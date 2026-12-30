@@ -1,7 +1,7 @@
 ---
-title: (2018) DKS internship 
+title: DKS Internship
 layout: default
-parent: Works
+parent: Experience
 nav_order: 11
 ---
 

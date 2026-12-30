@@ -23,7 +23,8 @@ Open <http://localhost:4000> in a browser. Jekyll will rebuild the site as files
 ## Repository structure
 
 - `index.md` - Homepage content
-- `docs/works/` - Education, research, and professional experience pages
+- `docs/resume.html` - Standalone HTML resume
+- `docs/experience/` - Education, research, and professional experience pages
 - `assets/images/` - Images and favicon assets
 - `assets/pdf/` - Downloadable documents
 - `_config.yml` - Jekyll and theme configuration

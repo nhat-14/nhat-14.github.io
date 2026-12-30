@@ -1,0 +1,75 @@
+.profile-section {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: start;
+  margin: 1rem 0 3rem;
+}
+
+.profile-card {
+  text-align: center;
+}
+
+.profile-card img.profile-photo {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-card h1 {
+  margin: 1rem 0 0.35rem;
+  font-size: 1.55rem;
+}
+
+.profile-role {
+  color: #666;
+  margin: 0 0 1rem;
+}
+
+.profile-links {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.profile-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 1px solid #bcc8c5;
+  border-radius: 4px;
+}
+
+.profile-link img {
+  width: 18px;
+  height: 18px;
+}
+
+.profile-about h2 {
+  margin-top: 0;
+}
+
+.profile-about .japanese {
+  color: #666;
+}
+
+.profile-about p:last-of-type {
+  margin-bottom: 0;
+}
+
+.profile-about p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 700px) {
+  .profile-section {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-card {
+    margin: 0 auto;
+  }
+}

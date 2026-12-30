@@ -1,7 +1,7 @@
 ---
-title: (2024-2025) Bosch Japan Internship
+title: Bosch Japan Internship
 layout: default
-parent: Works
+parent: Experience
 nav_order: 2
 ---
 

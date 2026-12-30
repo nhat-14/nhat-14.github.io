@@ -1,7 +1,7 @@
 ---
-title: (2019) AOTULE program 
+title: AOTULE Gas Mapping Program
 layout: default
-parent: Works
+parent: Experience
 nav_order: 8
 ---
 

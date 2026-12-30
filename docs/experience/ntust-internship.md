@@ -1,7 +1,7 @@
 ---
-title: (2019) NTUST intern 
+title: NTUST Research Internship
 layout: default
-parent: Works
+parent: Experience
 nav_order: 10
 ---
 

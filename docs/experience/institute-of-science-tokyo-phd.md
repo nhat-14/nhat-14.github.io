@@ -1,7 +1,7 @@
 ---
-title: (2022-2025) PhD Dissertation 
+title: Institute of Science Tokyo PhD
 layout: default
-parent: Works
+parent: Experience
 nav_order: 1
 ---
 

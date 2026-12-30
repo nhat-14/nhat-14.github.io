@@ -1,7 +1,7 @@
 ---
-title: (2025) NSTDA exchange 
+title: Thailand AIoT Exchange
 layout: default
-parent: Works
+parent: Experience
 nav_order: 3
 ---
 

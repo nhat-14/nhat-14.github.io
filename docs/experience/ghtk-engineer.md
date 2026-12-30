@@ -1,7 +1,7 @@
 ---
-title: (2019-2020) GHTK, JSC 
+title: GHTK Engineering
 layout: default
-parent: Works
+parent: Experience
 nav_order: 7
 ---
 

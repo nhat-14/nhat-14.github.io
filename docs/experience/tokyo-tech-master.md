@@ -1,7 +1,7 @@
 ---
-title: (2020-2022) Master Thesis 
+title: Tokyo Tech Master Thesis
 layout: default
-parent: Works
+parent: Experience
 nav_order: 6
 ---
 

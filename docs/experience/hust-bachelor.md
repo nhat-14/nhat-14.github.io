@@ -1,7 +1,7 @@
 ---
-title: (2018-2019) Bachelor Thesis 
+title: HUST Bachelor Thesis
 layout: default
-parent: Works
+parent: Experience
 nav_order: 9
 ---
 

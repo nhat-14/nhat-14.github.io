@@ -1,7 +1,7 @@
 ---
-title: (2024) Imperial-Tokyo Tech Global Fellows Programme
+title: Imperial-Tokyo Tech Global Fellows
 layout: default
-parent: Works
+parent: Experience
 nav_order: 4
 ---
 
