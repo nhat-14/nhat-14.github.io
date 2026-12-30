@@ -3,6 +3,9 @@ title: Thailand AIoT Exchange
 layout: default
 parent: Experience
 nav_order: 3
+period: "2025"
+affiliation: National Science and Technology Development Agency, Thailand
+affiliation_logo: https://commons.wikimedia.org/wiki/Special:FilePath/Logo_of_the_National_Science_and_Technology_Development_Agency_of_Thailand.svg
 ---
 
 ## A health monitoring IOT application

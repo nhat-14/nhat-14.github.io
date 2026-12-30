@@ -3,6 +3,9 @@ title: GHTK Engineering
 layout: default
 parent: Experience
 nav_order: 7
+period: "2019-2020"
+affiliation: Giao Hang Tiet Kiem
+affiliation_logo: https://ghtk.vn/assets/logo.svg
 ---
 
 ## Real-time WMS (Warehouse Management System) and WCS (Warehouse Control System).

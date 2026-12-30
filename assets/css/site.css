@@ -64,6 +64,76 @@
   margin-bottom: 0;
 }
 
+.experience-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.experience-list li {
+  padding: 0;
+}
+
+.experience-list li::before {
+  display: none;
+}
+
+.experience-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  height: 100%;
+  padding: 1rem;
+  border: 1px solid #d5dcda;
+  border-radius: 6px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.experience-card:hover,
+.experience-card:focus-visible {
+  border-color: #4b6f68;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.experience-logo {
+  display: flex;
+  flex: 0 0 76px;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 64px;
+  padding: 6px;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.experience-logo-dark {
+  background: #171717;
+}
+
+.experience-logo img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.experience-details {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 0.2rem;
+}
+
+.experience-period,
+.experience-affiliation {
+  color: #555;
+  font-size: 0.85rem;
+}
+
 @media (max-width: 700px) {
   .profile-section {
     grid-template-columns: 1fr;

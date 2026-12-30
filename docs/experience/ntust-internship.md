@@ -3,6 +3,9 @@ title: NTUST Research Internship
 layout: default
 parent: Experience
 nav_order: 10
+period: "2019"
+affiliation: National Taiwan University of Science and Technology
+affiliation_logo: https://commons.wikimedia.org/wiki/Special:FilePath/NTUST_name.svg
 ---
 
 ## Navigation of Automatic Guided Vehicles (AGV) using multiple vision-based algorithms

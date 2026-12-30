@@ -3,6 +3,9 @@ title: Tokyo Tech Master Thesis
 layout: default
 parent: Experience
 nav_order: 6
+period: "2020-2022"
+affiliation: Tokyo Institute of Technology (now Science Tokyo)
+affiliation_logo: https://www.isct.ac.jp/icon.svg
 ---
 
 ## Odor Source Localization in Obstacle Regions Using Switching Planning Algorithms with a Switching Framework

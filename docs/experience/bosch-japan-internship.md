@@ -3,6 +3,9 @@ title: Bosch Japan Internship
 layout: default
 parent: Experience
 nav_order: 2
+period: "2024-2025"
+affiliation: Bosch Japan
+affiliation_logo: https://assets.bosch.com/media/global/bosch_logo_res_260x85.webp
 ---
 
 ## Internship at Bosch Japan

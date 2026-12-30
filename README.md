@@ -30,6 +30,10 @@ Open <http://localhost:4000> in a browser. Jekyll will rebuild the site as files
 - `_config.yml` - Jekyll and theme configuration
 - `404.md` - Custom not-found page
 
+Experience pages use `period`, `affiliation`, and `affiliation_logo` in their
+front matter to populate the experience overview. Logo images are loaded from
+external sites.
+
 ## License
 
 This project is distributed under the Apache License 2.0. See [LICENSE](LICENSE) for the complete license text.

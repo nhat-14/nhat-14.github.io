@@ -3,6 +3,9 @@ title: Imperial-Tokyo Tech Global Fellows
 layout: default
 parent: Experience
 nav_order: 4
+period: "2024"
+affiliation: Imperial College London
+affiliation_logo: https://www.imperial.ac.uk/assets/website/images/favicon/favicon-192.png
 ---
 
 ## Imperial-Tokyo Tech Global Fellows Programme 2024

@@ -3,6 +3,9 @@ title: DKS Internship
 layout: default
 parent: Experience
 nav_order: 11
+period: "2018"
+affiliation: DKS Production and Trading
+affiliation_logo: https://dks.com.vn/images/logo.jpg
 ---
 
 ## 3D model construction of mechanical and electronic components.
