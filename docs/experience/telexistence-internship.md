@@ -4,14 +4,13 @@ layout: default
 parent: Experience
 nav_order: 5
 period: "2024"
-affiliation: Model T Operations (now TX Operations)
-affiliation_logo: https://txo-inc.com/img/logo_txo_white.png
-logo_dark_background: true
+affiliation: Model T Operations (TELEXISTENCE group)
+affiliation_logo: https://tx-inc.com/wp-content/uploads/2026/08/TX_siteicon_fulllogo_rounded_512-300x300.png
 ---
 
 ## Robotics Manufacturing and Assembly Internship
 
-I joined Model T Operations at its Harumi headquarters in Tokyo. The internship focused on duties related to the manufacturing and assembly of robots and peripheral equipment.
+I joined Model T Operations, a TELEXISTENCE group company, at its Harumi headquarters in Tokyo. The internship focused on duties related to the manufacturing and assembly of robots and peripheral equipment.
 
 This role provided practical experience in a robotics-focused work environment and supported the production and integration of robotic systems.
 

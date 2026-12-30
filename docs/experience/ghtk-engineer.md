@@ -2,7 +2,7 @@
 title: GHTK Engineering
 layout: default
 parent: Experience
-nav_order: 7
+nav_order: 8
 period: "2019-2020"
 affiliation: Giao Hang Tiet Kiem
 affiliation_logo: https://ghtk.vn/assets/logo.svg

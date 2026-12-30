@@ -66,8 +66,8 @@
 
 .experience-list {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
-  gap: 1rem;
+  grid-template-columns: 1fr;
+  gap: 0.6rem;
   margin: 1.5rem 0;
   padding: 0;
   list-style: none;
@@ -86,7 +86,7 @@
   align-items: center;
   gap: 1rem;
   height: 100%;
-  padding: 1rem;
+  padding: 0.65rem 1rem;
   border: 1px solid #d5dcda;
   border-radius: 6px;
   color: inherit;

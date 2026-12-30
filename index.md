@@ -23,3 +23,7 @@ layout: home
     <p class="japanese" lang="ja">東京科学大学でシステム制御工学の博士号を取得し、同大学では逆強化学習と高度な計画アルゴリズムを用いた化学プルーム追跡ロボティクスを研究しました。</p>
   </div>
 </section>
+
+## News
+
+- **November 2026:** [MONOist covered Mitsubishi Electric and Red Hat's work on open source and Margo](https://monoist.itmedia.co.jp/mn/articles/2611/16/news006.html) (Japanese; sponsored article). I contribute to the Margo work discussed, though I am not named in the article. [Read about my work]({{ '/docs/experience/mitsubishi-electric.html' | relative_url }}).

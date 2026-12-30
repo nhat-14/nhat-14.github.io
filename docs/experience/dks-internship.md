@@ -2,7 +2,7 @@
 title: DKS Internship
 layout: default
 parent: Experience
-nav_order: 11
+nav_order: 12
 period: "2018"
 affiliation: DKS Production and Trading
 affiliation_logo: https://dks.com.vn/images/logo.jpg

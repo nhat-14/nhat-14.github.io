@@ -2,7 +2,7 @@
 title: AOTULE Gas Mapping Program
 layout: default
 parent: Experience
-nav_order: 8
+nav_order: 9
 period: "2019"
 affiliation: Tokyo Institute of Technology (now Science Tokyo)
 affiliation_logo: https://www.isct.ac.jp/icon.svg

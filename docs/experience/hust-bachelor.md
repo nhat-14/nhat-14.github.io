@@ -2,7 +2,7 @@
 title: HUST Bachelor Thesis
 layout: default
 parent: Experience
-nav_order: 9
+nav_order: 10
 period: "2018-2019"
 affiliation: Hanoi University of Science and Technology
 affiliation_logo: https://hust.edu.vn/uploads/sys/logo-website02_136_200_1.png
