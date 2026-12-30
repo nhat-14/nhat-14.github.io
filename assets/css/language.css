@@ -26,6 +26,24 @@ html.language-ready .language-setting {
   font: inherit;
 }
 
+@media (max-width: 49.99rem) {
+  html.language-ready #main-header {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 3rem;
+  }
+
+  html.language-ready #main-header:not(.nav-open) .search {
+    display: none;
+  }
+
+  html.language-ready #main-header .search {
+    flex: 1;
+    min-width: 0;
+  }
+}
+
 @media print {
   html.language-ready .language-setting {
     display: none;

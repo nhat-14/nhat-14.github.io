@@ -64,7 +64,7 @@
   margin-bottom: 0;
 }
 
-.experience-list {
+.main-content .experience-list {
   display: grid;
   grid-template-columns: 1fr;
   gap: 0.35rem;
@@ -73,7 +73,8 @@
   list-style: none;
 }
 
-.experience-list li {
+.main-content .experience-list > li {
+  margin: 0;
   padding: 0;
 }
 
@@ -83,7 +84,7 @@
 
 .experience-card {
   display: grid;
-  grid-template-columns: 48px minmax(0, 1.4fr) minmax(0, 1fr) max-content;
+  grid-template-columns: 48px minmax(0, 1.4fr) minmax(0, 1fr) 7rem;
   align-items: center;
   gap: 0.65rem;
   height: 100%;
@@ -135,6 +136,7 @@
 
 .experience-period {
   white-space: nowrap;
+  text-align: right;
 }
 
 @media (max-width: 700px) {
@@ -145,7 +147,9 @@
   .profile-card {
     margin: 0 auto;
   }
+}
 
+@media (max-width: 1000px) {
   .experience-card {
     grid-template-columns: 40px minmax(0, 1fr) max-content;
     gap: 0.1rem 0.5rem;
