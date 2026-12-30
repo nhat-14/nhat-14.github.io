@@ -1,6 +1,6 @@
 ---
 title: Thailand AIoT Exchange
-layout: default
+layout: bilingual
 parent: Experience
 nav_order: 3
 period: "2025"

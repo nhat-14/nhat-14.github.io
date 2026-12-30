@@ -67,7 +67,7 @@
 .experience-list {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 0.6rem;
+  gap: 0.35rem;
   margin: 1.5rem 0;
   padding: 0;
   list-style: none;
@@ -82,11 +82,12 @@
 }
 
 .experience-card {
-  display: flex;
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1.4fr) minmax(0, 1fr) max-content;
   align-items: center;
-  gap: 1rem;
+  gap: 0.65rem;
   height: 100%;
-  padding: 0.65rem 1rem;
+  padding: 0.35rem 0.65rem;
   border: 1px solid #d5dcda;
   border-radius: 6px;
   color: inherit;
@@ -101,12 +102,11 @@
 
 .experience-logo {
   display: flex;
-  flex: 0 0 76px;
   align-items: center;
   justify-content: center;
-  width: 76px;
-  height: 64px;
-  padding: 6px;
+  width: 48px;
+  height: 36px;
+  padding: 3px;
   border-radius: 4px;
   background: #fff;
 }
@@ -121,17 +121,20 @@
   object-fit: contain;
 }
 
-.experience-details {
-  display: flex;
-  flex-direction: column;
+.experience-title,
+.experience-affiliation {
   min-width: 0;
-  gap: 0.2rem;
+  overflow-wrap: anywhere;
 }
 
 .experience-period,
 .experience-affiliation {
   color: #555;
   font-size: 0.85rem;
+}
+
+.experience-period {
+  white-space: nowrap;
 }
 
 @media (max-width: 700px) {
@@ -141,5 +144,24 @@
 
   .profile-card {
     margin: 0 auto;
+  }
+
+  .experience-card {
+    grid-template-columns: 40px minmax(0, 1fr) max-content;
+    gap: 0.1rem 0.5rem;
+  }
+
+  .experience-logo {
+    grid-row: span 2;
+    width: 40px;
+  }
+
+  .experience-affiliation {
+    grid-column: 2 / 4;
+  }
+
+  .experience-period {
+    grid-column: 3;
+    grid-row: 1;
   }
 }

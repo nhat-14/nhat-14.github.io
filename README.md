@@ -34,6 +34,17 @@ Experience pages use `period`, `affiliation`, and `affiliation_logo` in their
 front matter to populate the experience overview. Logo images are loaded from
 external sites.
 
+## Languages
+
+The language selector switches between English and Japanese and saves the choice
+in the browser. English remains available when JavaScript is disabled. Experience
+pages use the `bilingual` layout and have a matching Japanese Markdown file in
+`_includes/ja/`; navigation and affiliation translations live in `_data/ja.yml`.
+Keep both versions up to date when changing a page. Publication citations retain
+their original titles in both languages.
+
+Run the language-setting checks with `node --test tests/language.test.js`.
+
 ## License
 
 This project is distributed under the Apache License 2.0. See [LICENSE](LICENSE) for the complete license text.

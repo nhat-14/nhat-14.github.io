@@ -1,6 +1,6 @@
 ---
 title: DKS Internship
-layout: default
+layout: bilingual
 parent: Experience
 nav_order: 12
 period: "2018"

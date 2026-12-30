@@ -4,15 +4,19 @@
 <meta charset="UTF-8">
 <title>Luong Duc Nhat - Resume</title>
 <link rel="stylesheet" href="/assets/css/resume.css">
+<link rel="stylesheet" href="/assets/css/language.css">
+<script src="/assets/js/language.js"></script>
 </head>
 <body>
 <nav class="resume-actions" aria-label="Resume actions">
-<a href="/">&larr; Back to homepage</a>
-<button type="button" onclick="window.print()">Print / Save PDF</button>
+<a href="/"><span class="lang-en" lang="en">&larr; Back to homepage</span><span class="lang-ja" lang="ja">&larr; ホームに戻る</span></a>
+<label class="language-setting"><span>Language / 言語</span><select class="language-select" aria-label="Language / 言語"><option value="en">English</option><option value="ja">日本語</option></select></label>
+<button type="button" onclick="window.print()"><span class="lang-en" lang="en">Print / Save PDF</span><span class="lang-ja" lang="ja">印刷 / PDF保存</span></button>
 </nav>
 <h1>LUONG DUC NHAT</h1>
 <p class="contact">+81 (70) 8478-0420 &#8226; Tokyo, Japan &#8226; <a href="mailto:nhat.luongduc@gmail.com">nhat.luongduc@gmail.com</a> &#8226; <a href="https://scholar.google.com/citations?user=Jj6xszMAAAAJ&amp;hl=vi">Google Scholar</a> &#8226; <a href="https://github.com/nhat-14">GitHub</a></p>
 
+<div class="lang-en" lang="en">
 <h2>Education</h2>
 <h3>Ph.D. in Systems and Control Engineering, Institute of Science Tokyo, Japan <span>Sept. 2025</span></h3>
 <h3>Master of Systems and Control Engineering, Tokyo Institute of Technology, Japan <span>2020 - 2022</span></h3>
@@ -95,32 +99,99 @@
 <ul>
 <li>Duc Nhat Luong and Tsubasa Masui, <a href="https://ossjapan2026.sched.com/event/2YNUF/dont-lock-it-in-knowledge-circulation-with-open-source-innersource-in-the-ai-era-tsubasa-masui-mitsubishi-electric-corporation-duc-nhat-luong-mitsubishi-electric">"Don't Lock It In: Knowledge Circulation With Open Source &amp; InnerSource in the AI Era,"</a> Open Source Summit Japan, December 9, 2026.</li>
 </ul>
+</div>
 
-<h2>Publications</h2>
-<h3>International Journal Papers</h3>
-<ul class="publication-list">
+<div class="lang-ja" lang="ja">
+<h2>学歴</h2>
+<h3>東京科学大学 システム制御工学 博士 <span>2025年9月</span></h3>
+<h3>東京工業大学 システム制御工学 修士 <span>2020年～2022年</span></h3>
+<h3>ハノイ工科大学 メカトロニクス工学 学士 <span>2014年～2019年</span></h3>
+
+<h2>スキル</h2>
+<p><b>技術:</b> C++、Python、ROS、強化学習、動作・経路計画、Git、組み込みシステム、IoT、SQL、Apache TVM、CAD</p>
+<p><b>言語・その他:</b> 英語（IELTS 7.0）、日本語（JLPT N2）、ベトナム語（母語）、Microsoft Office</p>
+
+<h2>職務・研究経験</h2>
+<div class="job">
+<h3>三菱電機株式会社 研究開発エンジニア <span>2025年10月～現在</span></h3>
+<p><i>日本・横浜</i></p>
+<ul><li>オープンソース &amp; インナーソース共創推進部に所属し、Project Margo に貢献。</li></ul>
+</div>
+<div class="job">
+<h3>ボッシュ インターン <span>2024年11月～2025年6月</span></h3>
+<p><i>日本・神奈川</i></p>
+<ul>
+<li>DOORS と JIRA による要求管理を支援。</li>
+<li>システムテストベンチと車両での検証・妥当性確認試験を支援。</li>
+<li>システムおよび部品（ECU / VCU）レベルの試験仕様を作成。</li>
+<li>顧客プロジェクト業務と機能安全分析を支援。</li>
+</ul>
+</div>
+<div class="job">
+<h3>TELEXISTENCE Inc. インターン <span>2024年4月～8月</span></h3>
+<p><i>日本・東京</i></p>
+<ul><li>Ghost モデルのロボットアームの組立を支援（5か月で120台）。</li><li>機械・電気部品の在庫管理を担当。</li></ul>
+</div>
+<div class="job">
+<h3>三菱電機株式会社 情報技術総合研究所 研究インターン <span>2023年10月～2024年2月</span></h3>
+<p><i>日本・神奈川</i></p>
+<ul><li>CPU、GPU、機械学習アクセラレータ向けのオープンソース機械学習コンパイラ Apache TVM に貢献。</li><li>未対応の AI モデルのコンパイルを支援し、TVM Meta Schedule のコストモデルの改善を検討。</li></ul>
+</div>
+<div class="job">
+<h3>東京科学大学 博士課程研究 <span>2022年10月～2025年9月</span></h3>
+<p><i>日本・東京</i></p>
+<ul>
+<li>深層逆強化学習を用いてカイコガの行動から匂い探索戦略を学習し、安全・救助用途の自律移動ロボットに報酬関数を適用。</li>
+<li>ガス源の確率を可視化し、匂いの測定経路を提案する Unity の複合現実アプリケーションを開発。MQTT を介して Meta Quest 2 とセンサーデータを交換。</li>
+<li>障害物環境で匂い源を探索するロボット向けに、アルゴリズムの切り替えフレームワークを開発。</li>
+<li>自律移動ロボットが収集した疎な測定値からガス分布マップを構築。</li>
+</ul>
+</div>
+<div class="job">
+<h3>Giao Hang Tiet Kiem バックエンドエンジニア <span>2019年10月～2020年9月</span></h3>
+<p><i>ベトナム・ハノイ</i></p>
+<ul><li>電子商取引向けの荷物処理と作業員・トラック運転手のシフト管理のため、リアルタイムデータシステム（WMS・WCS）を開発。</li><li>高速バーコードリーダーを使う自動仕分けコンベヤーのユニットを設計・構築。</li><li>荷物の仕分け工程を可視化する携帯電話・ディスプレイ向け Android アプリを開発。</li></ul>
+</div>
+<div class="job">
+<h3>台湾科技大学 研究助手 <span>2019年3月～5月</span></h3>
+<p><i>台湾・台北</i></p>
+<ul><li>倉庫向け無人搬送車にカメラと超音波センサーを統合。</li><li>C++ で RRT* を用いた ROS 経路計画パッケージを設計し、RViz と実機実験で検証。</li></ul>
+</div>
+<div class="job">
+<h3>DKS Production and Trading Co., Ltd インターン <span>2018年6月～8月</span></h3>
+<p><i>ベトナム・ハノイ</i></p>
+<ul><li>顧客の要件に合わせ、Autodesk Inventor と SOLIDWORKS で機械・電子部品の3Dモデルを作成。</li></ul>
+</div>
+
+<h2>登壇</h2>
+<ul><li>Duc Nhat Luong、Tsubasa Masui、<a href="https://ossjapan2026.sched.com/event/2YNUF/dont-lock-it-in-knowledge-circulation-with-open-source-innersource-in-the-ai-era-tsubasa-masui-mitsubishi-electric-corporation-duc-nhat-luong-mitsubishi-electric">"Don't Lock It In: Knowledge Circulation With Open Source &amp; InnerSource in the AI Era,"</a> Open Source Summit Japan、2026年12月9日。</li></ul>
+</div>
+
+<h2><span class="lang-en" lang="en">Publications</span><span class="lang-ja" lang="ja">研究業績</span></h2>
+<h3><span class="lang-en" lang="en">International Journal Papers</span><span class="lang-ja" lang="ja">国際学術誌論文</span></h3>
+<ul class="publication-list" lang="en">
 <li>D.-N. Luong, R. Watanabe, S. Shigaki, C. Hernandez-Reyes, and D. Kurabayashi, <a href="https://doi.org/10.1038/s44182-026-00123-x">"Robotic odor source localization in clustered environment via inverse reinforcement learning from animals,"</a> <i>npj Robotics</i>, 4, 57, 2026.</li>
 <li>H. Dan, S. Maki, D.-N. Luong, and D. Kurabayashi, <a href="https://doi.org/10.1080/01691864.2026.2690222">"Diffusion state classification system for odor source localization using manifold learning and clustering techniques,"</a> <i>Advanced Robotics</i>, 40(13), 785-796, 2026.</li>
-<li>D. Luong, H. Q. D. Tran, and D. Kurabayashi, "Reactive-probabilistic hybrid search method for odour source localization in an obstructed environment," <i>SICE Journal of Control, Measurement, and System Integration</i>, 17(1), 2024.</li>
-<li>D. Luong and D. Kurabayashi, "Odor Source Localization in Obstacle Regions Using Switching Planning Algorithms with a Switching Framework," <i>Sensors</i>, 23(3), 1140, 2023.</li>
-<li>K. Okajima, S. Shigaki, T. Suko, D. Luong, C. H. Reyes, Y. Hattori, K. Sanada, and D. Kurabayashi, "A novel framework based on a data-driven approach for modelling organism behaviour in chemical plume tracing," <i>J. R. Soc. Interface</i>, 18, 20210171, 2021.</li>
-<li>T. T. Mac, C.-Y. Lin, D. Luong, N. G. Huan, P. C. Hoang, and H. H. Hai, "Hybrid SLAM-based Exploration of a Mobile Robot for 3D Scenario Reconstruction and Autonomous Navigation," <i>Acta Polytechnica Hungarica</i>, 18(5), 197-212, 2021.</li>
+<li>D. Luong, H. Q. D. Tran, and D. Kurabayashi, <a href="https://doi.org/10.1080/18824889.2024.2374569">"Reactive-probabilistic hybrid search method for odour source localization in an obstructed environment,"</a> <i>SICE Journal of Control, Measurement, and System Integration</i>, 17(1), 2024.</li>
+<li>D. Luong and D. Kurabayashi, <a href="https://doi.org/10.3390/s23031140">"Odor Source Localization in Obstacle Regions Using Switching Planning Algorithms with a Switching Framework,"</a> <i>Sensors</i>, 23(3), 1140, 2023.</li>
+<li>K. Okajima, S. Shigaki, T. Suko, D. Luong, C. H. Reyes, Y. Hattori, K. Sanada, and D. Kurabayashi, <a href="https://doi.org/10.1098/rsif.2021.0171">"A novel framework based on a data-driven approach for modelling organism behaviour in chemical plume tracing,"</a> <i>J. R. Soc. Interface</i>, 18, 20210171, 2021.</li>
+<li>T. T. Mac, C.-Y. Lin, N. G. Huan, D. Luong, P. C. Hoang, and H. H. Hai, <a href="https://doi.org/10.12700/APH.18.6.2021.6.11">"Hybrid SLAM-based Exploration of a Mobile Robot for 3D Scenario Reconstruction and Autonomous Navigation,"</a> <i>Acta Polytechnica Hungarica</i>, 18(6), 197-212, 2021.</li>
 </ul>
 
-<h3>International Conference Papers</h3>
-<ul class="publication-list">
+<h3><span class="lang-en" lang="en">International Conference Papers</span><span class="lang-ja" lang="ja">国際会議論文</span></h3>
+<ul class="publication-list" lang="en">
 <li>D. Luong, S. Maki, H. Dan, and D. Kurabayashi, "Mapping Obstructed Environment Using High Degree-Of-Freedom Gas Sensor Device," SICE Festival 2024 with Annual Conference, 2024.</li>
-<li>D. Luong and D. Kurabayashi, "Multiresolution Grid Map-Based Odor Source Localization Via Multiple Planning Algorithms," SICE Annual Conference, 2023.</li>
-<li>D. Luong and D. Kurabayashi, "Switch planning algorithms for odor source localization in obstacle region based on the entropy gain rate of information," AROB-ISBC-SWARM, 2022.</li>
+<li>D. Luong and D. Kurabayashi, <a href="https://t2r2.star.titech.ac.jp/cgi-bin/publicationinfo.cgi?lv=en&amp;q_publication_content_number=CTT100910284">"Multiresolution Grid Map-Based Odor Source Localization Via Multiple Planning Algorithms,"</a> SICE Annual Conference, 2023.</li>
+<li>D. Luong and D. Kurabayashi, <a href="https://t2r2.star.titech.ac.jp/cgi-bin/publicationinfo.cgi?lv=en&amp;q_publication_content_number=CTT100867159">"Switch planning algorithms for odor source localization in obstacle region based on the entropy gain rate of information,"</a> AROB-ISBC-SWARM, 2022.</li>
 </ul>
 
-<h3>Domestic Conference Papers</h3>
-<ul class="publication-list">
+<h3><span class="lang-en" lang="en">Domestic Conference Papers</span><span class="lang-ja" lang="ja">国内会議論文</span></h3>
+<ul class="publication-list" lang="en">
 <li>I. Kusakawa, S. Maki, D.-N. Luong, H. Dan, and D. Kurabayashi, <a href="https://doi.org/10.1299/jsmermd.2025.2P1-O02">"Perceptual State Estimation for Chemical Plume Tracing Using a High-Degree-of-Freedom Chemical Measurement Device,"</a> JSME Robotics and Mechatronics Conference, 2P1-O02, 2025.</li>
-<li>R. Watanabe, D. Luong, S. Shigaki, H. Dan, and D. Kurabayashi, "Extraction of silkworm moth odor-search strategies using inverse reinforcement learning in obstacle regions," 24th SICE SI Division Conference, 2023.</li>
-<li>T. Ogawa, D. Luong, S. Shigaki, and D. Kurabayashi, "Odor direction estimation based on phase differences in a multidimensional sensing device," 24th SICE SI Division Conference, 2023.</li>
-<li>S. Maki, D. Luong, and D. Kurabayashi, "Prototype and measurement experiment of a high degree-of-freedom sensing device for chemical plume tracing," JSME Robotics and Mechatronics Conference, 2023.</li>
-<li>T. Ogawa, D. Luong, S. Shigaki, and D. Kurabayashi, "Three-degree-of-freedom sampling strategy for chemical plume tracing in a two-dimensional plane," JSME Robotics and Mechatronics Conference, 2022.</li>
+<li>R. Watanabe, D. Luong, S. Shigaki, H. Dan, and D. Kurabayashi, <a href="https://t2r2.star.titech.ac.jp/cgi-bin/publicationinfo.cgi?lv=en&amp;q_publication_content_number=CTT100918376">"Extraction of silkworm moth odor-search strategies using inverse reinforcement learning in obstacle regions,"</a> 24th SICE SI Division Conference, 2023.</li>
+<li>T. Ogawa, D. Luong, S. Shigaki, H. Dan, and D. Kurabayashi, <a href="https://t2r2.star.titech.ac.jp/cgi-bin/publicationinfo.cgi?lv=en&amp;q_publication_content_number=CTT100918378">"Odor direction estimation based on phase differences in a multidimensional sensing device,"</a> 24th SICE SI Division Conference, 2023.</li>
+<li>S. Maki, D. Luong, and D. Kurabayashi, <a href="https://doi.org/10.1299/jsmermd.2023.1P1-F24">"Prototype and measurement experiment of a high degree-of-freedom sensing device for chemical plume tracing,"</a> JSME Robotics and Mechatronics Conference, 2023.</li>
+<li>T. Ogawa, D. Luong, S. Shigaki, and D. Kurabayashi, <a href="https://doi.org/10.1299/jsmermd.2022.2A1-O09">"Three-degree-of-freedom sampling strategy for chemical plume tracing in a two-dimensional plane,"</a> JSME Robotics and Mechatronics Conference, 2022.</li>
 </ul>
 </body>
 </html>

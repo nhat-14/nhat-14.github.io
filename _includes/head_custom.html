@@ -4,3 +4,6 @@
   }
 </style>
 <link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="{{ '/assets/css/language.css' | relative_url }}">
+<script>window.japaneseTitles = {{ site.data.ja.titles | jsonify }};</script>
+<script src="{{ '/assets/js/language.js' | relative_url }}"></script>

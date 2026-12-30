@@ -1,6 +1,6 @@
 ---
 title: Institute of Science Tokyo PhD
-layout: default
+layout: bilingual
 parent: Experience
 nav_order: 1
 period: "2022-2025"

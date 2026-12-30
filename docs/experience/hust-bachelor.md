@@ -1,6 +1,6 @@
 ---
 title: HUST Bachelor Thesis
-layout: default
+layout: bilingual
 parent: Experience
 nav_order: 10
 period: "2018-2019"

@@ -1,6 +1,6 @@
 ---
 title: Bosch Japan Internship
-layout: default
+layout: bilingual
 parent: Experience
 nav_order: 2
 period: "2024-2025"

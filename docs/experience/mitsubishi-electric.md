@@ -1,6 +1,6 @@
 ---
 title: Mitsubishi Electric R&D
-layout: default
+layout: bilingual
 parent: Experience
 nav_order: -2
 period: "2025-present"
@@ -11,6 +11,12 @@ affiliation_logo: https://www.mitsubishielectric.com/global/common/img/sharehous
 # Mitsubishi Electric R&D
 
 I work as an R&D engineer in Mitsubishi Electric's Open Source &amp; InnerSource Program Office in Yokohama, Japan. I contribute to [Project Margo](https://margo.org/), an open-source initiative focused on interoperability at the industrial edge.
+
+## Open Source Summit Japan 2026
+
+On December 9, 2026, I spoke with Tsubasa Masui at Open Source Summit Japan about open source and InnerSource knowledge sharing.
+
+**Talk:** [Don't Lock It In: Knowledge Circulation With Open Source &amp; InnerSource in the AI Era](https://ossjapan2026.sched.com/event/2YNUF/dont-lock-it-in-knowledge-circulation-with-open-source-innersource-in-the-ai-era-tsubasa-masui-mitsubishi-electric-corporation-duc-nhat-luong-mitsubishi-electric).
 
 ## Related news
 

@@ -1,6 +1,6 @@
 ---
 title: GHTK Engineering
-layout: default
+layout: bilingual
 parent: Experience
 nav_order: 8
 period: "2019-2020"

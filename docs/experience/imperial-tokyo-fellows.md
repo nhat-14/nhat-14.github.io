@@ -1,6 +1,6 @@
 ---
 title: Imperial-Tokyo Tech Global Fellows
-layout: default
+layout: bilingual
 parent: Experience
 nav_order: 4
 period: "2024"

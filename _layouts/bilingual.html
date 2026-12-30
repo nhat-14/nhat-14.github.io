@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<div class="lang-en" lang="en">
+{{ content }}
+</div>
+<div class="lang-ja" lang="ja">
+{% capture translation_path %}ja/{{ page.name }}{% endcapture %}
+{% capture translation %}{% include {{ translation_path }} %}{% endcapture %}
+{{ translation | markdownify }}
+</div>

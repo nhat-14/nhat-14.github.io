@@ -16,7 +16,7 @@ plugins:
 color_scheme: light
 
 # Footer content
-footer_content: "Copyright &copy; 2022-2026 Luong Duc Nhat. Distributed under the <a href=\"https://github.com/nhat-14/nhat-14.github.io/blob/main/LICENSE\">Apache License 2.0</a>."
+footer_content: "<span class=\"lang-en\" lang=\"en\">Copyright &copy; 2022-2026 Luong Duc Nhat. Distributed under the <a href=\"https://github.com/nhat-14/nhat-14.github.io/blob/main/LICENSE\">Apache License 2.0</a>.</span><span class=\"lang-ja\" lang=\"ja\">Copyright &copy; 2022-2026 Luong Duc Nhat. <a href=\"https://github.com/nhat-14/nhat-14.github.io/blob/main/LICENSE\">Apache License 2.0</a> で公開しています。</span>"
 
 # Back to top link
 back_to_top: false

@@ -1,6 +1,6 @@
 ---
 title: NTUST Research Internship
-layout: default
+layout: bilingual
 parent: Experience
 nav_order: 11
 period: "2019"

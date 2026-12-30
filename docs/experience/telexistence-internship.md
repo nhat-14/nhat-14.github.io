@@ -1,6 +1,6 @@
 ---
 title: Model T Operations Internship
-layout: default
+layout: bilingual
 parent: Experience
 nav_order: 5
 period: "2024"

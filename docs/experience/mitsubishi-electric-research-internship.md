@@ -1,6 +1,6 @@
 ---
 title: Mitsubishi Electric Research Internship
-layout: default
+layout: bilingual
 parent: Experience
 nav_order: 6
 period: "2023-2024"

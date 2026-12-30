@@ -1,6 +1,6 @@
 ---
 title: Tokyo Tech Master Thesis
-layout: default
+layout: bilingual
 parent: Experience
 nav_order: 7
 period: "2020-2022"

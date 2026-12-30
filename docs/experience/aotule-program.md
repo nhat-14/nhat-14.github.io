@@ -1,12 +1,16 @@
 ---
-title: AOTULE Gas Mapping Program
-layout: default
+title: AOTULE Program (Asia-Oceania Top University League on Engineering)
+layout: bilingual
 parent: Experience
 nav_order: 9
 period: "2019"
-affiliation: Tokyo Institute of Technology (now Science Tokyo)
-affiliation_logo: https://www.isct.ac.jp/icon.svg
+affiliation: Tokyo Institute of Technology
+affiliation_logo: https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo_Institute_of_Technology_symbol.svg
 ---
+
+# AOTULE Program
+
+Asia-Oceania Top University League on Engineering (AOTULE), 2019.
 
 ## Probabilistic mapping of gas distribution in a cluttered indoors environment
 
