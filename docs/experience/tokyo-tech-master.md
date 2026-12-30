@@ -5,7 +5,7 @@ parent: Experience
 nav_order: 7
 period: "2020-2022"
 affiliation: Tokyo Institute of Technology (now Science Tokyo)
-affiliation_logo: https://www.isct.ac.jp/icon.svg
+affiliation_logo: https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo_Institute_of_Technology_symbol.svg
 ---
 
 ## Odor Source Localization in Obstacle Regions Using Switching Planning Algorithms with a Switching Framework
